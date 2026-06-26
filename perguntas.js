@@ -1,24 +1,35 @@
 criaCartao(
-    'Programação',
-    'O que é Python?',
-    'O Python é uma linguagem de programação'
+    'Fisíca',
+    'Céu Azul',
+    'O ar espalha mais a cor azul da luz do Sol do que as outras cores. '
 )
 
-criaCartao(
-    'Geografia',
-    'Qual a capital da França?',
-    'A capital da França é Paris'
-)
 
 criaCartao(
-    'Programação',
-    'O que é uma função?',
-    'Uma função é um bloco de código que executa alguma tarefa'
+    'Fisíca',
+    '1kg Penas vs. 1kg Chumbo',
+    'Têm o mesmo peso (1 kg), mas o ar dá mais "sustentação" às penas, fazendo o chumbo parecer levemente mais pesado na balança comum.'
 )
 
+
 criaCartao(
-    'Lingua inglesa',
-    'Como se diz oi em Inglês?',
-    'Oi em ingles é HI (RAI)'
+    'Fisíca',
+    'Som no espaço?',
+    'Não existe som no espaço. O som precisa de ar para se propagar, e lá é vácuo. '
 )
+
+
+criaCartao(
+    'Fisíca',
+    'Gelo flutuar',
+    'A água expande quando congela. Isso deixa o gelo menos denso (mais leve) que a água líquida.'
+)
+
+
+criaCartao(
+    'Fisíca',
+    'Lua não cair',
+    'Ela está caindo, mas tem tanta velocidade lateral que fica "errando" a Terra e girando em órbita. '
+)
+
 
